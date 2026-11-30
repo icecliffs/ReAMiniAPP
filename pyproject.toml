@@ -1,0 +1,23 @@
+[project]
+name = "miniqq-detect"
+version = "1.0.0"
+description = "QQ/微信小程序攻击面分析工具"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=0.85.0",
+    # 打包环境下提供完整 CA 根证书，避免启动阶段 HTTPS 证书校验失败（issue #4）
+    "certifi>=2024.2.2",
+]
+
+[tool.flet]
+org = "com.nextwq"
+product = "NextWQ"
+artifact = "NextWQ"
+company = "Gh0xE9（纵观深信）"
+copyright = "Copyright (c) Gh0xE9（纵观深信）"
+
+[tool.flet.app]
+module = "main"
+path = "."
+# 注：已移除 hide_window_on_start（issue #2）——
+# 启动时隐藏窗口会让双击 exe 后长时间没有任何反馈，被用户误以为没反应。
