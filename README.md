@@ -1,15 +1,6 @@
-<div align="center">
-
-<!-- ───────────── LOGO 预留位置 ─────────────
-     把 Logo 保存为 ./assets/logo.png（建议 200×200 / 256×256，透明底 PNG）。
-     放好后：取消下面 <img> 的注释，并删除 "[ LOGO ]" 占位文字即可。
-     ─────────────────────────────────────────── -->
-<!-- <img src="./assets/logo.png" alt="ReAMiniAPP Logo" width="160" /> -->
-
-<br />
-<sub>[ LOGO ]</sub>
-
-<br /><br />
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="ReAMiniAPP">
+</p>
 
 # ReAMiniAPP
 
