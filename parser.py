@@ -1,16 +1,3 @@
-"""小程序包静态分析模块。
-
-核心类 :class:`MiniAppAnalyzer` 对解包后的小程序目录做静态分析：
-    - ``app-service.js`` 中的 wx/qq API 调用（含上下文片段）
-    - 提取全部 URL 并按 api / cdn / docs / web / other 分类
-    - 敏感信息匹配（token、密钥、IP、邮箱、JWT、数据库连接串等）
-    - 权限（scope）与 requiredPrivateInfos 分析
-    - 综合风险评分
-
-模块底部的四个 ``analyze_*`` 函数用于读取小程序本地区域数据
-（fetchData / auth / ls / fs）并返回预览信息列表。
-"""
-
 import os
 import re
 import json

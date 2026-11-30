@@ -1,4 +1,3 @@
-# ── Python 字节码与缓存 ──
 __pycache__/
 *.py[cod]
 *.pyo
@@ -8,8 +7,6 @@ __pycache__/
 *.dylib
 *.egg-info/
 *.egg
-
-# ── 构建与打包产物（一律不入库） ──
 dist/
 build/
 *.exe
@@ -18,41 +15,27 @@ build/
 *.zip
 *.spec
 .flet/
-
-# ── 环境与密钥 ──
 .env
 .env.*
 *.key
 *.pem
-
-# ── 虚拟环境 ──
 .venv/
 venv/
 env/
-
-# ── IDE / 编辑器 ──
 .idea/
 .vscode/
 *.sublime-*
-
-# ── 测试与工具缓存 ──
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
 htmlcov/
-
-# ── 编辑器临时文件 ──
 *.swp
 *.swo
 *~
-
-# ── 操作系统垃圾文件 ──
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# ── 日志与临时文件 ──
 *.log
 *.tmp
 *.temp

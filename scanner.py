@@ -1,18 +1,3 @@
-"""QQNT 路径定位与小程序缓存扫描模块。
-
-包含三个部分：
-    - :func:`resolve_custom_path`      : 把用户选择的目录解析为安装路径/数据路径
-    - :class:`QQPathScanner`           : 自动定位 QQNT 安装目录与用户数据目录
-    - :class:`MiniAppScanner`          : 在数据目录中枚举已缓存的小程序包
-
-小程序缓存目录约定（QQNT）：
-    temps/miniapp_src/<appId>_<version>_<hash>/   解包后的小程序源码
-    temps/miniapp_pkgs/                           未解包的小程序包
-    temps/miniapp_icons/                          小程序图标缓存
-    fetchData/<appId>/                            网络请求落盘数据
-    msf/log/*.qqxlog                              运行日志
-"""
-
 import os
 import sys
 import json
