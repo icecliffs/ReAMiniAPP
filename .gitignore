@@ -40,3 +40,7 @@ desktop.ini
 *.tmp
 *.temp
 NextWQ-crash.log
+
+# ── WorkBuddy 工作区数据（本地私有，任何层级都不得入库） ──
+.workbuddy/
+**/.workbuddy/

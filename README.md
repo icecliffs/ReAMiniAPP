@@ -1,4 +1,30 @@
-# ReAMiniAPP - QQ小程序及各种小程序攻击面分析工具
+<div align="center">
+
+<!-- ───────────── LOGO 预留位置 ─────────────
+     把 Logo 保存为 ./assets/logo.png（建议 200×200 / 256×256，透明底 PNG）。
+     放好后：取消下面 <img> 的注释，并删除 "[ LOGO ]" 占位文字即可。
+     ─────────────────────────────────────────── -->
+<!-- <img src="./assets/logo.png" alt="ReAMiniAPP Logo" width="160" /> -->
+
+<br />
+<sub>[ LOGO ]</sub>
+
+<br /><br />
+
+# ReAMiniAPP
+
+**Reverse ALL Mini APP — QQ / 各类小程序攻击面分析工具**
+
+[![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)](#)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-green.svg)](#)
+[![Flet](https://img.shields.io/badge/Flet-0.85%2B-purple.svg)](#)
+[![Version](https://img.shields.io/badge/Version-1.0.0-orange.svg)](#)
+
+[功能特性](#feature) · [截图](#screenshot) · [免责声明](#alert)
+
+</div>
+
+---
 
 各种小程序攻击面分析工具（**ReAMiniAPP**, Reverse ALL Mini APP），**目前自动搜索并分析 QQNT 中的小程序**，并提供良好的界面显示，帮助红队人员快速扩大攻击面，有啥新的想法可以提出来，目前还在完善当中，预计添加更多功能，不局限于 QQ小程序分析，后面还会加入各种各样的小程序，例如淘宝、哔哩哔哩、支付宝等一系列小程序分析工具，个人和AI都开发有限，欢迎提交PR贡献您的一份力
 
